@@ -68,6 +68,18 @@ Prefer not to install? Download the zip file instead, unpack it and run `ARAM Ma
   <img src="docs/insights.png" width="820" alt="Insights with play style radar, calendar and MVP statistics">
 </p>
 
+**Friends.** Follow your friends and see a race for who has the most champions at your mastery goal, the most points, the best win rate and the most MVP and SVP titles. Add players with one click from your friends list, or look up any Riot ID.
+
+<p align="center">
+  <img src="docs/friends.png" width="820" alt="Friends page with a mastery race between you and the players you follow">
+</p>
+
+Every player has a profile with a head-to-head against you, your play styles on top of each other and a mastery duel champion by champion.
+
+<p align="center">
+  <img src="docs/friend.png" width="820" alt="Player profile with a head-to-head comparison">
+</p>
+
 **Matches.** Every saved ARAM game with both teams, damage, items and what happened in champ select.
 
 <p align="center">
@@ -87,7 +99,18 @@ Prefer not to install? Download the zip file instead, unpack it and run `ARAM Ma
 - The app reads the League client's local API and Riot's Live Client Data API on your own PC. It shows only what you could already see yourself.
 - It does not automate any input, does not read game memory and changes nothing in the client, apart from saving the random build as an item set.
 - The client only hands out your most recent games, so the app saves each ARAM game itself. Statistics get better the longer you use it.
-- Everything is stored locally in `%LOCALAPPDATA%\ARAM Mastery\`. Nothing is uploaded.
+- Everything is stored locally in `%LOCALAPPDATA%\ARAM Mastery\`.
+- On the Friends page, players without the app are read from the League client: their mastery and latest 20 games.
+
+## Sharing
+
+From version 3.1.0 your profile is shared with other people who use ARAM Mastery, so friends with the app can see each other's whole history, also when League is closed.
+
+- **What is sent:** only your own numbers. Riot ID, profile icon, level, mastery per champion, achievement counts and your saved ARAM games with your own stats. No other players' names are sent.
+- **Who can see it:** people who use the app and share their own profile.
+- **When it starts:** the app shows a notice the first time. Nothing is sent before that notice has been shown.
+- **How to turn it off:** Settings → Sharing. Turning it off deletes your profile on the server.
+- **Where it goes:** a small server run by the developer of the app. It is not run by Riot Games.
 
 The screenshots above use made-up demo data.
 
